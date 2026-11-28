@@ -12,6 +12,10 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 Open [the local site](http://127.0.0.1:4173/). Press `Ctrl+C` in the terminal to stop the server. The files in `dist/` are the site and can be served directly. There is no build step.
 
+## Deployment
+
+GitHub Actions publishes `dist/` to GitHub Pages on pushes to `main`. The workflow also supports a manual run from the repository’s Actions tab.
+
 ## Editing content
 
 - `dist/index.html` contains the introduction, audiences, and services.
