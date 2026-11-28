@@ -21,15 +21,15 @@ GitHub Actions publishes `dist/` to GitHub Pages on pushes to `main`. The workfl
 ## Editing content
 
 - `dist/index.html` contains the introduction, audiences, and services.
-- `dist/about/index.html` contains Roseann’s biography. Add her approved portrait and public CV link here when available.
-- `dist/contact/index.html` contains the contact message and a hidden reviews section. Replace the message with approved contact details. Add approved testimonials to the reviews section and remove its `hidden` attribute once it has content.
+- `dist/about/index.html` contains Roseann’s biography and links to her LinkedIn profile for her CV and experience. Add her approved portrait here when available.
+- `dist/contact/index.html` contains Roseann’s phone number, LinkedIn profile, and a hidden reviews section. Add approved testimonials to the reviews section and remove its `hidden` attribute once it has content.
 - `dist/assets/site.css` contains the shared styles and color palette.
 - The site bundles Bricolage Grotesque Regular in `dist/assets/`. The font’s SIL Open Font License is included alongside it.
 
 ## Before publishing
 
 - Have Roseann approve the biography, preferred professional title, service descriptions, and where she can see clients.
-- Use her CV to confirm the details of her experience at Mathare Hospital, training at Kenya Medical Training College (KMTC), and the exact name of her advanced mental health qualification and institution.
+- Confirm the details of any additional experience at Mathare Hospital and the exact name and institution of any additional mental health qualification before adding them.
 - Confirm how Roseann supports people experiencing psychosis or living with schizophrenia and when she refers them to specialist care before adding either topic to the site.
 - Confirm the specific sign language Roseann uses and how people can request sign-language access.
-- Confirm contact details, availability, and how to request a consultation or school visit. Obtain permission before publishing any testimonials.
+- Confirm availability and how to request a consultation or school visit. Obtain permission before publishing any testimonials.
