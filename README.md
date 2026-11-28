@@ -31,5 +31,5 @@ GitHub Actions publishes `dist/` to GitHub Pages on pushes to `main`. The workfl
 - Have Roseann approve the biography, preferred professional title, service descriptions, and where she can see clients.
 - Confirm the details of any additional experience at Mathare Hospital and the exact name and institution of any additional mental health qualification before adding them.
 - Confirm how Roseann supports people experiencing psychosis or living with schizophrenia and when she refers them to specialist care before adding either topic to the site.
-- Confirm the specific sign language Roseann uses and how people can request sign-language access.
+- Confirm how people can request Kenyan Sign Language access.
 - Confirm availability and how to request a consultation or school visit. Obtain permission before publishing any testimonials.
