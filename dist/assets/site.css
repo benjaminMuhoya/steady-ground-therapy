@@ -204,6 +204,18 @@ nav a[aria-current='page'], nav a:hover { text-decoration: underline; }
 
 .section-intro p { max-inline-size: 21rem; margin-block-start: 1rem; }
 
+.paradigm-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); background: var(--blue-pale); }
+.paradigm-copy p { max-inline-size: 40rem; }
+
+.paradigm-sources {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+  margin-block-start: 0.65rem;
+  padding: 0;
+  list-style: none;
+}
+
 .support-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
