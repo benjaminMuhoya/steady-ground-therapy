@@ -1,5 +1,7 @@
 # Steady Ground Therapy
 
+[Visit the live Steady Ground Therapy website](https://benjaminmuhoya.github.io/steady-ground-therapy/)
+
 A standalone, build-free website for Roseann Wangechi Muhoya. It uses HTML and CSS and has no package dependencies.
 
 ## Local preview
