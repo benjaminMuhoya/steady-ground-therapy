@@ -202,8 +202,6 @@ nav a[aria-current='page'], nav a:hover { text-decoration: underline; }
   gap: var(--gap);
 }
 
-.section-intro p { max-inline-size: 21rem; margin-block-start: 1rem; }
-
 .paradigm-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); background: var(--blue-pale); }
 .paradigm-copy p { max-inline-size: 40rem; }
 
