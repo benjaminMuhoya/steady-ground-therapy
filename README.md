@@ -21,7 +21,7 @@ GitHub Actions publishes `dist/` to GitHub Pages on pushes to `main`. The workfl
 ## Editing content
 
 - `dist/index.html` contains the introduction, audiences, and services.
-- `dist/about/index.html` contains Roseann’s biography and links to her LinkedIn profile for her CV and experience. Add her approved portrait here when available.
+- `dist/about/index.html` contains Roseann’s biography, her photo at `dist/assets/roseann.webp`, and the link to her LinkedIn profile for her CV and experience.
 - `dist/contact/index.html` contains Roseann’s phone number, LinkedIn profile, and a hidden reviews section. Add approved testimonials to the reviews section and remove its `hidden` attribute once it has content.
 - `dist/assets/site.css` contains the shared styles and color palette.
 - The site bundles Bricolage Grotesque Regular in `dist/assets/`. The font’s SIL Open Font License is included alongside it.

@@ -263,6 +263,16 @@ nav a[aria-current='page'], nav a:hover { text-decoration: underline; }
 
 .about-intro h1 { max-inline-size: 11ch; }
 .about-intro p { max-inline-size: 28rem; }
+.biography-with-photo { align-items: center; }
+.biography-with-photo h2 { margin-block-end: 1.25rem; }
+
+.biography-photo {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 1rem;
+}
+
 .prose { max-inline-size: 36rem; font-size: 1.22rem; }
 .prose p + p { margin-block-start: 1em; }
 .prose .button { margin-block-start: 1.5rem; font-size: 1.0625rem; }
